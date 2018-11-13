@@ -1,3 +1,5 @@
+# Our week to week activities and hurdles we faced are mentioned in the activities.md file
+
 ### WHAT IS CONGESTION??
 
       congestion control ensures that the sender does not overflow the network. Comparing to the flow control
